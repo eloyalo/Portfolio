@@ -16,3 +16,4 @@ dist/
 
 # Script de despliegue local (no se publica)
 deploy.sh
+.directory
