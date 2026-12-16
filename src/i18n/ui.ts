@@ -7,6 +7,7 @@ const es = {
   'nav.projects': 'Proyectos',
   'nav.contact': 'Contacto',
   'nav.language': 'Idioma',
+  'nav.theme': 'Cambiar entre claro y oscuro',
   'nav.skip': 'Saltar al contenido',
 
   'hero.contact': 'Hablemos',
@@ -60,6 +61,7 @@ export const ui: Record<Lang, Record<UiKey, string>> = {
     'nav.projects': 'Proxectos',
     'nav.contact': 'Contacto',
     'nav.language': 'Idioma',
+    'nav.theme': 'Cambiar entre claro e escuro',
     'nav.skip': 'Saltar ao contido',
 
     'hero.contact': 'Falemos',
@@ -108,6 +110,7 @@ export const ui: Record<Lang, Record<UiKey, string>> = {
     'nav.projects': 'Projects',
     'nav.contact': 'Contact',
     'nav.language': 'Language',
+    'nav.theme': 'Toggle light and dark',
     'nav.skip': 'Skip to content',
 
     'hero.contact': "Let's talk",
@@ -156,6 +159,7 @@ export const ui: Record<Lang, Record<UiKey, string>> = {
     'nav.projects': 'Projetos',
     'nav.contact': 'Contacto',
     'nav.language': 'Idioma',
+    'nav.theme': 'Alternar entre claro e escuro',
     'nav.skip': 'Saltar para o conteúdo',
 
     'hero.contact': 'Vamos falar',
@@ -204,6 +208,7 @@ export const ui: Record<Lang, Record<UiKey, string>> = {
     'nav.projects': 'Проекты',
     'nav.contact': 'Контакты',
     'nav.language': 'Язык',
+    'nav.theme': 'Переключить светлую и тёмную тему',
     'nav.skip': 'Перейти к содержимому',
 
     'hero.contact': 'Связаться',
